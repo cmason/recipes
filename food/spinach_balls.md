@@ -18,3 +18,5 @@ My mom would make these every Christmas eve for our dinner of appetizers. Making
 
 Mix all ingredients together in a large bowl and chill for several hours.
 Shape into small balls and place on lightly greased cookie sheets. Bake at 350&deg;F for 20-30 minutes.
+
+Yields: 90-100
